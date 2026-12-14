@@ -1,0 +1,13 @@
+# Career Master - Python packages
+# Install with:  pip install -r requirements.txt   (or just double-click setup.bat)
+
+streamlit>=1.67.0        # web app / UI
+SQLAlchemy>=2.0.40       # database ORM
+PyMySQL>=1.1.1           # MySQL driver
+cryptography>=44.0.0     # needed by PyMySQL for MySQL 8 login
+bcrypt>=4.2.0            # password hashing
+google-genai>=1.20.0     # Google Gemini AI
+plotly>=6.0.0            # charts
+fpdf2>=2.8.3             # PDF download
+Markdown>=3.7            # markdown -> PDF
+tzdata>=2024.1           # time zones on Windows
